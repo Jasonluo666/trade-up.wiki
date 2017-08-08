@@ -53,14 +53,14 @@ The team have access to a demo company on the Trade-Up system with projects, emp
 
 # _Key Stakeholders_
 ### Business owner
-&nbsp;&nbsp;&nbsp;&nbsp; Annalisa O’ Sullivan
+&nbsp;&nbsp;&nbsp;&nbsp; Annalisa O’ Sullivan <br/>
 &nbsp;&nbsp;&nbsp;&nbsp; Trent O’ Sullivan
 
 ### Consultant
 &nbsp;&nbsp;&nbsp;&nbsp; Bruce Hyslop
 
 ### External contractors
-&nbsp;&nbsp;&nbsp;&nbsp; Wollemi Systems including Maria Garcia , Chris Kingdom and Brendan Leeper
+&nbsp;&nbsp;&nbsp;&nbsp; Wollemi Systems including Maria Garcia, Chris Kingdom and Brendan Leeper
 
 
 # _Stakeholders’ Expectations_
