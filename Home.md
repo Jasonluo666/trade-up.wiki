@@ -25,45 +25,6 @@ Different to other rostering systems in the marketplace, Trade-Up will incorpora
 The team have access to a demo company on the Trade-Up system with projects, employees and Timesheets entered to use as sample data. 
 
 
-# _Team Members’ Role_
-### Team Lead: Jie
-- Work with communication leader, technical leader, and customer; understand their work
-- Understand the whole project and make decisions aligned with business value, course requirements, and team members’ interests
-- Make sure everyone in a team can have something to do (might have some conflicts with project manager)
-
-### Technical Lead:  David
-- Understand the all the technologies of the product (both front-end , back-end, algorithm and AI)
-- Solve other members’ technical issues if possible
-- Work with team leader, Bruce and other technical members in Trade-up
-
-### Communication Lead:  Atlas (Lin) & Hong 
-- Organize meetings
-- Understand Agile method
-- Can use JIRA to show work with visualisation. (e.g. burndown chart) 
-- Update to date clients 
-- Get everyone else’s availability 
-- Do they really know that’s what they want?
-- What do they really need aside from all the other stuff that they “want”?
-
-### Team member: Honggu & Jason
-- Focus on how to implement the whole system
-- Understand what technology we will use in the team and try to learn quickly
-- Try to be creative and criticize other people’s work if you think something is not right.
-
-
-# _Key Stakeholders_
-### Business owner
-&nbsp;&nbsp;&nbsp;&nbsp; Annalisa O’ Sullivan
-
-&nbsp;&nbsp;&nbsp;&nbsp; Trent O’ Sullivan
-
-### Consultant
-&nbsp;&nbsp;&nbsp;&nbsp; Bruce Hyslop
-
-### External contractors
-&nbsp;&nbsp;&nbsp;&nbsp; Wollemi Systems including Maria Garcia, Chris Kingdom and Brendan Leeper
-
-
 # _Stakeholders’ Expectations_
 They want to have a mobile web application, which can integrate their own system later, satisfying three main aims:
 1. Should take into account finish date and productivity result to date
