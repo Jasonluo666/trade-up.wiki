@@ -25,17 +25,11 @@ Different to other rostering systems in the marketplace, Trade-Up will incorpora
 The team have access to a demo company on the Trade-Up system with projects, employees and Timesheets entered to use as sample data. 
 
 
-# _Stakeholders’ Expectations_
-They want to have a mobile web application, which can integrate their own system later, satisfying three main aims:
-1. Should take into account finish date and productivity result to date
-2. Updated daily based on productivity results and staff availability
-3. Disseminate Roster information to employees and Foreman
-
-
 # _How our Project will Make Things Better to Clients_
 - We plan to use agile project management method in meeting with our client’s needs more effectively & efficiently. This will include: effective communication within team and customers; provide seamless/end-to-end experience; TDD testing plan to ensure the quality of the product; daily scrum meeting makes members more productive; sprint review meeting and sprint planning meeting give regular feedback to the customers.
 
 - Our project will add new features to the existing software to make the existing software more intelligent more comprehensive and more detailed and thus better and more to meet customer requirements.
+
 
 
 # _Project milestones, scheduling and deliverables_
@@ -44,11 +38,3 @@ They want to have a mobile web application, which can integrate their own system
 - 5 Sprints in total (2 weeks 1 sprint) in this semester; 
 
 - We are required by our client to deliver at least Epic 1 by the end of week 10;
-
-
-# _Current Project Progress_
-**Current sprint: sprint 1**
-
-**Total sprints in this semester: 5**
-
-**Period: 07/Aug/17 10:45 AM - 21/Aug/17 10:45 AM**
