@@ -1,4 +1,4 @@
-# _External reference_
+# _External Reference_
 - ### [JIRA](https://tradeup123.atlassian.net) 
 - ### [Doodle](https://doodle.com/poll/txw9s4fut7ve6bg4)
 - ### [Github](https://github.com/davidRoussov/trade-up)
