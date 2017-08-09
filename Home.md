@@ -46,46 +46,9 @@ They want to have a mobile web application, which can integrate their own system
 - We are required by our client to deliver at least Epic 1 by the end of week 10;
 
 
-# _User Story Map_
-[![](https://github.com/Jasonluo666/trade-up/blob/master/image/USM.png?raw=true)][USMpage]
-
-[USMpage]:https://drive.google.com/file/d/0Bzc3lP9XuDfveVEwU2d2RzdUQVk/view
-
-USM is updated on Google Drive: https://drive.google.com/file/d/0Bzc3lP9XuDfveVEwU2d2RzdUQVk/view
-
-
 # _Current Project Progress_
 **Current sprint: sprint 1**
 
 **Total sprints in this semester: 5**
 
 **Period: 07/Aug/17 10:45 AM - 21/Aug/17 10:45 AM**
-
-
-# _Tools_
-- **JIRA** 
-  - for agile project management
-- **Doodle** 
-  - for organising meeting
-- **Facebook group** 
-  - to have instant chat
-- **Slack** 
-  - to communicate with Trade-up
-- **github** 
-  - to organise our project
-- **Ionic creator/inVision** 
-  - for prototype
-- **Google drive** 
-  - for file/notes sharing
-- **React** 
-  - for front end development
-- **Mysql** 
-  - for database
-
-
-# _External reference list_
-- ### [JIRA](https://tradeup123.atlassian.net) 
-- ### [Doodle](https://doodle.com/poll/txw9s4fut7ve6bg4)
-- ### [Github](https://github.com/davidRoussov/trade-up)
-- ### [Ionic creator](https://creator.ionic.io/)
-- ### [Google drive](https://drive.google.com/drive/folders/0B-KwcSa5tCbxcms0NWh1a3ZHcFE?usp=sharing)
