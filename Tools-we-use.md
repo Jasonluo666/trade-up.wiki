@@ -1,0 +1,19 @@
+# _Tools_
+- **JIRA** 
+  - for agile project management
+- **Doodle** 
+  - for organising meeting
+- **Facebook group** 
+  - to have instant chat
+- **Slack** 
+  - to communicate with Trade-up
+- **github** 
+  - to organise our project
+- **Ionic creator/inVision** 
+  - for prototype
+- **Google drive** 
+  - for file/notes sharing
+- **React** 
+  - for front end development
+- **Mysql** 
+  - for database
