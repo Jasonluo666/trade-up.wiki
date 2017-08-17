@@ -1,11 +1,3 @@
-<div align="center">
-<img src="https://github.com/Jasonluo666/trade-up/blob/master/image/logo.png?raw=true"  alt="Logo" />
-</div>
-
-<div align="center">
-<img src="https://github.com/Jasonluo666/trade-up/blob/master/image/Trade-Up.png"  alt="Trade-Up" />
-</div>
-
 # _Trade-up’s Vision_
 Trade-up is a software company that aims to solve the inefficiency of the labour usage in Australian construction companies. The cost of employment as well as the cost of materials are consistent amongst subcontractors due to industrial relations and working conditions such as weather. Thus, it is vital to point out the amount of workers working on particular jobs in terms of economic terms. This will help to carry out work using the least amount of money.
 
